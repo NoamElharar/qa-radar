@@ -1052,15 +1052,15 @@ sources:
   - id: clalit
     name: כללית
     type: direct
-    tier: A
-    adapter: redmatch
+    tier: D
+    adapter: link-out
     homepage: https://jobs.clalitapps.co.il/clalit/index.html?ci=0
-    everyHours: 6 # 1.6 MB response, QA roles are rare
-    options:
-      searchUrl: https://jobs.clalitapps.co.il/CandidateAPI/api//position/Search/9E6C0368-A39E-4D83-803E-CF2AF0BA28DD
-      countryId: 2
-      jobsPage: https://jobs.clalitapps.co.il/clalit/index.html?ci=0
-      companyPrefix: כללית
+    # The site opens from Israel but has never answered the collector on GitHub's servers ("fetch
+    # failed" on every run, robots.txt included). It was a redmatch source (CandidateAPI position
+    # search, countryId 2), should it ever become reachable. Its page takes no search term in the URL.
+    note: 'האתר לא נגיש לאיסוף האוטומטי — לחפש "QA" בתיבת החיפוש באתר'
+    quickLinks:
+      - { label: 'כל המשרות', url: 'https://jobs.clalitapps.co.il/clalit/index.html?ci=0' }
 
   - id: maccabi
     name: מכבי
