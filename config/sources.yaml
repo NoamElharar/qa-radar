@@ -821,22 +821,17 @@ sources:
   - id: migdal
     name: מגדל
     type: direct
-    tier: A
-    adapter: embedded-json
-    homepage: https://my.migdal.co.il/about/jobs
-    everyHours: 3
+    tier: B
+    adapter: adamtotal-site
+    # Since mid-October 2026 the jobs are on an adamtotal career site (www.migdal.co.il/about/jobs
+    # redirects there); the old content API now answers with an error and the old page is empty.
+    # ~40 jobs on 2 pages of ~1.2 MB (inline images). Its keyword search doesn't find "QA", so the
+    # whole list is read.
+    homepage: https://career.adamtotal.co.il/Home/Index?token=6C91E014-E0F6-4DE7-8270-E235245BD569
+    everyHours: 6
     options:
-      # The jobs page loads this list from the site's content API; robots.txt allows /data/api/.
-      url: https://my.migdal.co.il/data/api/ContentData/FrontContentData/?ListType=Jobs&Source=content
-      api: true
-      path: Data
-      urlTemplate: 'https://my.migdal.co.il/about/jobs#job-{id}'
-      fields:
-        id: _id
-        title: jobTitle
-        location: jobLocation
-        description: ['jobArea[].areaTitle', jobScope, jobDescription, requirements]
-        postedAt: _updateDate
+      baseUrl: https://career.adamtotal.co.il
+      token: 6C91E014-E0F6-4DE7-8270-E235245BD569
 
   # ─────────────────────────── Tech companies ───────────────────────────
   - id: wix
