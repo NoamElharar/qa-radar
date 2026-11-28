@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T13:12:13.886Z",
+  "generatedAt": "2026-11-28T13:22:04.931Z",
   "sources": [
     {
       "id": "linkedin",
@@ -2323,9 +2323,16 @@
       "id": "clalit",
       "name": "כללית",
       "type": "direct",
-      "tier": "A",
+      "tier": "D",
       "homepage": "https://jobs.clalitapps.co.il/clalit/index.html?ci=0",
-      "status": "error",
+      "quickLinks": [
+        {
+          "label": "כל המשרות",
+          "url": "https://jobs.clalitapps.co.il/clalit/index.html?ci=0"
+        }
+      ],
+      "note": "האתר לא נגיש לאיסוף האוטומטי — לחפש \"QA\" בתיבת החיפוש באתר",
+      "status": "link-out",
       "consecutiveFailures": 222,
       "baselineDone": false,
       "recentCounts": [],
