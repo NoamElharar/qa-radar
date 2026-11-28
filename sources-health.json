@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T13:22:04.931Z",
+  "generatedAt": "2026-11-28T13:29:32.742Z",
   "sources": [
     {
       "id": "linkedin",
@@ -1406,6 +1406,24 @@
       "fetched": 22,
       "kept": 1,
       "durationMs": 5180
+    },
+    {
+      "id": "urtalent",
+      "name": "UR Talent",
+      "type": "agency",
+      "tier": "A",
+      "homepage": "https://urtalent.co/for-candidates#jobs",
+      "status": "ok",
+      "consecutiveFailures": 0,
+      "baselineDone": true,
+      "recentCounts": [
+        72
+      ],
+      "lastRunAt": "2026-11-28T13:29:32.742Z",
+      "lastSuccessAt": "2026-11-28T13:29:32.742Z",
+      "fetched": 72,
+      "kept": 8,
+      "durationMs": 45764
     },
     {
       "id": "inmanage",
