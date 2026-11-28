@@ -564,6 +564,31 @@ sources:
     # system about twice a day); robots.txt asks for 10 s between requests, which the collector honours.
     options: { baseUrl: 'https://banani-hr.com', postType: jobs }
 
+  - id: urtalent
+    name: UR Talent
+    type: agency
+    tier: A
+    adapter: embedded-json
+    homepage: https://urtalent.co/for-candidates#jobs
+    everyHours: 2 # 5 jobs per request: ~15 requests for the Israeli jobs
+    # The jobs section loads this feed (the agency's iSmartRecruit jobs, newest first; it also lists
+    # Europe, hence the Israel filter). robots.txt allows all crawlers except named AI-training bots;
+    # the site has no terms of use. The feed also names each job's end client, which the site itself
+    # keeps hidden ("Active search") — deliberately not read.
+    options:
+      url: https://urtalent.co/filterjobs?format=json&country%5B%5D=Israel
+      api: true
+      path: jobs
+      pagination: { param: row, start: 0, step: 5, max: 40, total: count }
+      fields:
+        id: jobId
+        title: jobTitle
+        url: applyUrl
+        location: location
+        country: country
+        description: jobDescription
+        postedAt: dateOpened
+
   - id: inmanage
     name: InManage
     type: agency

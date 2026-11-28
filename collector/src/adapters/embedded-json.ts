@@ -39,6 +39,20 @@ export const embeddedJsonOptionsSchema = z
     fields: jobFieldsSchema,
     /** Job URL from the item: "{id}" is the extracted id, any other "{path}" reads that item field. */
     urlTemplate: z.string().optional(),
+    /**
+     * A paged API: ?{param}=start, start+step, … until a page adds no new jobs, at most `max` pages.
+     * `step` is 1 for page numbers, or the page size for row offsets. With row offsets, `total` (a
+     * path to the item count in each answer) also stops it after the last page.
+     */
+    pagination: z
+      .object({
+        param: z.string(),
+        start: z.number().default(0),
+        step: z.number().int().positive().default(1),
+        max: z.number().int().positive().default(10),
+        total: z.string().optional(),
+      })
+      .optional(),
   })
   .refine((o) => o.nextData || o.pattern || o.api, {
     message: 'set `nextData: true`, `api: true` or a `pattern`',
@@ -150,7 +164,30 @@ export function mapItems(items: unknown[], fields: JobFields, urlTemplate?: stri
   });
 }
 
-export const embeddedJsonAdapter: Adapter = async ({ source, http }) => {
+export const embeddedJsonAdapter: Adapter = async ({ source, http, log }) => {
   const options = embeddedJsonOptionsSchema.parse(source.options);
-  return parseEmbeddedJson(await http.text(options.url), options);
+  if (!options.pagination) return parseEmbeddedJson(await http.text(options.url), options);
+
+  const { param, start, step, max, total } = options.pagination;
+  const all: RawJob[] = [];
+  const seen = new Set<string>();
+  for (let page = 0; page < max; page++) {
+    const pageUrl = new URL(options.url);
+    pageUrl.searchParams.set(param, String(start + page * step));
+    const body = await http.text(pageUrl.toString());
+    const fresh = parseEmbeddedJson(body, options).filter((j) => {
+      const key = j.sourceJobId ?? j.url ?? j.title;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+    all.push(...fresh);
+    if (!fresh.length) break;
+    if (total && step > 1) {
+      const count = Number(getPath(JSON.parse(body), total)[0]);
+      if (Number.isFinite(count) && (page + 1) * step >= count) break;
+    }
+    if (page === max - 1) log(`stopped at pagination limit (${max} pages)`);
+  }
+  return all;
 };

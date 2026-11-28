@@ -38,6 +38,11 @@ describe('parseSourceDate — absolute dates', () => {
     expect(parseSourceDate('2026-10-01T13:04:26.986Z', now)).toBe('2026-10-01T13:04:26.986Z');
     expect(parseSourceDate('Sun, 16 Nov 2025 10:09:22 +0000', now)).toBe('2025-11-16T10:09:22.000Z');
   });
+  it('reads Unix timestamps from JSON APIs, in milliseconds or seconds', () => {
+    expect(parseSourceDate('1790000000000', now)).toBe('2026-09-21T14:13:20.000Z');
+    expect(parseSourceDate('1790000000', now)).toBe('2026-09-21T14:13:20.000Z');
+    expect(parseSourceDate('12345', now)).toBeUndefined(); // not a timestamp
+  });
   it('rejects sentinels, garbage and future dates', () => {
     expect(parseSourceDate('01/01/1900', now)).toBeUndefined();
     expect(parseSourceDate('בקרוב', now)).toBeUndefined();

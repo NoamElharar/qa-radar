@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { adamtotalSiteAdapter, parseAdamtotalPage } from '../src/adapters/adamtotal.ts';
 import { ajaxLoadMoreAdapter, readAlmQuery } from '../src/adapters/ajax-load-more.ts';
 import { mapComeet } from '../src/adapters/comeet.ts';
-import { getPath, parseEmbeddedJson } from '../src/adapters/embedded-json.ts';
+import { embeddedJsonAdapter, getPath, parseEmbeddedJson } from '../src/adapters/embedded-json.ts';
 import { htmlAdapter, htmlOptionsSchema, parseHtmlJobs } from '../src/adapters/html.ts';
 import { extractBundleRecords, findScript, parseJsBundle } from '../src/adapters/js-bundle.ts';
 import { loadConfig, type SourceConfig } from '../src/config.ts';
@@ -220,6 +220,69 @@ describe('html adapter (selector-driven)', () => {
 });
 
 describe('embedded JSON adapter', () => {
+  it('pages through a row-offset API and stops at its total (UR Talent)', async () => {
+    const all = Array.from({ length: 12 }, (_, i) => ({
+      jobId: 2700 + i,
+      jobTitle: `Job ${i}`,
+      country: 'Israel',
+      dateOpened: 1795651200000,
+      applyUrl: `https://app.ismartrecruit.test/jobDescription?x=${i}`,
+    }));
+    const requested: string[] = [];
+    const jobs = await embeddedJsonAdapter({
+      source: {
+        id: 'x',
+        options: {
+          url: 'https://agency.test/filterjobs?format=json&country%5B%5D=Israel',
+          api: true,
+          path: 'jobs',
+          pagination: { param: 'row', start: 0, step: 5, max: 40, total: 'count' },
+          fields: { id: 'jobId', title: 'jobTitle', url: 'applyUrl', country: 'country', postedAt: 'dateOpened' },
+        },
+      } as unknown as SourceConfig,
+      http: {
+        text: async (url: string) => {
+          const u = new URL(url);
+          expect(u.searchParams.getAll('country[]')).toEqual(['Israel']); // the filter survives paging
+          const row = Number(u.searchParams.get('row'));
+          requested.push(String(row));
+          return JSON.stringify({ count: all.length, jobs: all.slice(row, row + 5) });
+        },
+      } as unknown as PoliteClient,
+      log: () => {},
+      isQaCandidate: () => true,
+    });
+    // 12 items, 5 per page: three requests, and none for the empty fourth page.
+    expect(requested).toEqual(['0', '5', '10']);
+    expect(jobs).toHaveLength(12);
+    expect(jobs[0]).toMatchObject({ sourceJobId: '2700', postedAt: '1795651200000', country: 'Israel' });
+  });
+
+  it('stops paging when a page adds nothing new (an API that ignores the parameter)', async () => {
+    let calls = 0;
+    const jobs = await embeddedJsonAdapter({
+      source: {
+        id: 'x',
+        options: {
+          url: 'https://agency.test/jobs',
+          api: true,
+          pagination: { param: 'page', start: 1, max: 10 },
+          fields: { id: 'id', title: 'title' },
+        },
+      } as unknown as SourceConfig,
+      http: {
+        text: async () => {
+          calls++;
+          return JSON.stringify([{ id: 1, title: 'QA' }]);
+        },
+      } as unknown as PoliteClient,
+      log: () => {},
+      isQaCandidate: () => true,
+    });
+    expect(calls).toBe(2);
+    expect(jobs).toHaveLength(1);
+  });
+
   it('reads __NEXT_DATA__ with array paths (Compie)', () => {
     const data = {
       props: {

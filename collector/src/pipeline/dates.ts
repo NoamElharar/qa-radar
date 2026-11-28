@@ -152,6 +152,10 @@ export function parseSourceDate(raw: string | null | undefined, now: Date = new 
     date = relativeHebrew(text, now);
   } else if (/ago|today|yesterday|just now/i.test(text)) {
     date = relativeEnglish(text, now);
+  } else if (/^\d{12,13}$/.test(text)) {
+    date = new Date(Number(text)); // Unix time in milliseconds (JSON APIs: "dateOpened": 1795651200000)
+  } else if (/^\d{10}$/.test(text)) {
+    date = new Date(Number(text) * 1000); // … or in seconds
   } else {
     const parsed = Date.parse(text);
     if (!Number.isNaN(parsed)) date = new Date(parsed);
