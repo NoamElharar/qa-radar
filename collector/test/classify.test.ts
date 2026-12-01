@@ -43,6 +43,14 @@ describe('QA relevance — accepted', () => {
     });
   });
 
+  it('sanity tests are software-testing context (QualiGate\'s automation-infrastructure role)', () => {
+    const title = 'מומחה/ית אוטומציה פרילנסר/ית לפרויקט End-to-End';
+    expect(classifier.decideQa(title, 'בניית תשתית אוטומציה מאפס וכתיבת בדיקות שפיות ( Sanity ).', false).qa).toBe(true);
+    expect(classifier.decideQa(title, 'Build the automation framework and the sanity suite.', false).qa).toBe(true);
+    // "End-to-End" alone stays ambiguous: it is also how business-process (RPA) projects are described.
+    expect(classifier.decideQa(title, 'אוטומציה של תהליכים עסקיים מקצה לקצה ב-UiPath', false).qa).toBe(false);
+  });
+
   it('…unless the source page is already a QA category', () => {
     expect(classifier.decideQa('מפתח/ת אוטומציה', 'תכנות בקרי PLC', true).qa).toBe(true);
   });
