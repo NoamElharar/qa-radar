@@ -564,6 +564,20 @@ sources:
     # system about twice a day); robots.txt asks for 10 s between requests, which the collector honours.
     options: { baseUrl: 'https://banani-hr.com', postType: jobs }
 
+  - id: qualigate
+    name: QualiGate
+    type: agency
+    tier: A
+    adapter: rss
+    homepage: https://www.qualigate.co.il/משרות/משרות-qa-ידני/
+    # WP Job Manager. The category pages' main lists load nothing (in a browser too); the jobs a
+    # visitor can see are the "משרות אחרונות" list, and the plugin's job feed holds exactly those
+    # (7 at launch). The feed ignores paging (?paged=2 repeats page 1), so one request per run.
+    # robots.txt allows everything but /wp-admin/; the site has no terms of use.
+    options:
+      feedUrl: https://www.qualigate.co.il/?feed=job_feed
+      maxPages: 1
+
   - id: urtalent
     name: UR Talent
     type: agency
