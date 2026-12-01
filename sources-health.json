@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T09:01:17.065Z",
+  "generatedAt": "2026-12-01T09:32:45.458Z",
   "sources": [
     {
       "id": "linkedin",
@@ -1912,6 +1912,24 @@
       "kept": 0,
       "error": "the API answered with an HTML page instead of JSON (bot protection or a moved API)",
       "durationMs": 5910
+    },
+    {
+      "id": "fmr",
+      "name": "FMR",
+      "type": "direct",
+      "tier": "D",
+      "homepage": "https://www.fmr.co.il/career",
+      "quickLinks": [
+        {
+          "label": "משרות פתוחות",
+          "url": "https://www.fmr.co.il/career#jobs"
+        }
+      ],
+      "note": "תנאי השימוש אוסרים איסוף אוטומטי של מידע מהאתר (crawlers) — בדיקה ידנית בלבד",
+      "status": "link-out",
+      "consecutiveFailures": 0,
+      "baselineDone": false,
+      "recentCounts": []
     },
     {
       "id": "harel",
