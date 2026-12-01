@@ -830,6 +830,19 @@ sources:
     quickLinks:
       - { label: 'כל המשרות', url: 'https://www.xnes.co.il/jobs/' }
 
+  - id: fmr
+    name: FMR
+    type: direct
+    tier: D
+    adapter: link-out
+    homepage: https://www.fmr.co.il/career
+    # A Webflow page that lists every job in its HTML (~10, QA under "פיתוח"), and robots.txt is empty
+    # — but the terms of service forbid building a database from the site by automated retrieval
+    # ("crawlers", "automated data mining tools"), so it is checked by hand only.
+    note: תנאי השימוש אוסרים איסוף אוטומטי של מידע מהאתר (crawlers) — בדיקה ידנית בלבד
+    quickLinks:
+      - { label: 'משרות פתוחות', url: 'https://www.fmr.co.il/career#jobs' }
+
   # ─────────────────────────── Insurance ───────────────────────────
   - id: harel
     name: הראל
