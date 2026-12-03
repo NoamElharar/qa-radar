@@ -143,6 +143,23 @@ describe('factsOf', () => {
     expect(facts.replyDays).toBe(1);
   });
 
+  it('counts a CV the recruiter sent on as an answer and a conversation, timed from the call', () => {
+    const facts = factsOf(
+      item(
+        'a:1',
+        entry({
+          status: 'recruiter_submitted',
+          appliedAt: daysAgo(10),
+          history: steps(['applied', 10], ['recruiter_call', 7], ['recruiter_submitted', 6]),
+        }),
+      ),
+      'A',
+    );
+    expect(facts.reached).toMatchObject({ replied: true, conversation: true, interview: false });
+    expect(facts.inProcess).toBe(true);
+    expect(facts.replyDays).toBe(3);
+  });
+
   it('has no answer while the application is only "הגשתי"', () => {
     const facts = factsOf(item('a:1', entry()), 'A');
     expect(facts.reached.replied).toBe(false);

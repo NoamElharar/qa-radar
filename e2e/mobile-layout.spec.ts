@@ -173,8 +173,8 @@ test('the status menu of the top card is fully visible — never under the heade
 test('every filter chip on "שלי" is fully on screen — none cut off at the edge', async ({ page }) => {
   // Saved statuses across the whole pipeline, so every status chip is shown.
   const now = new Date().toISOString();
-  const statuses = ['applied', 'recruiter_call', 'home_assignment', 'interview', 'interview_video', 'interview_frontal', 'awaiting_answer', 'offer', 'rejected', 'irrelevant', 'saved'];
-  const ids = ['manual', 'automation', 'long', 'back', 'baseline', 'north', 'closed', 'm1', 'm2', 'm3', 'm4'];
+  const statuses = ['applied', 'recruiter_call', 'recruiter_submitted', 'home_assignment', 'interview', 'interview_video', 'interview_frontal', 'awaiting_answer', 'offer', 'rejected', 'irrelevant', 'saved'];
+  const ids = ['manual', 'automation', 'long', 'back', 'baseline', 'north', 'closed', 'm1', 'm2', 'm3', 'm4', 'm5'];
   const seeded = Object.fromEntries(
     statuses.map((status, i) => [`fixture:${ids[i]}`, { status, updatedAt: now, appliedAt: now, snapshot: { title: `משרה ${i}`, url: '' } }]),
   );

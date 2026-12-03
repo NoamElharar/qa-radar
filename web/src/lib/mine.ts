@@ -68,6 +68,7 @@ export const PIPELINE: JobStatus[] = [
   'saved',
   'applied',
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview',
   'interview_video',
@@ -89,6 +90,7 @@ export const GROUP_ORDER: JobStatus[] = [
   'interview_video',
   'interview',
   'home_assignment',
+  'recruiter_submitted',
   'recruiter_call',
   'applied',
   'saved',
@@ -106,6 +108,7 @@ export const COLLAPSED_BY_DEFAULT: ReadonlySet<JobStatus> = new Set([
 const APPLIED_STATUSES: ReadonlySet<JobStatus> = new Set([
   'applied',
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview',
   'interview_video',

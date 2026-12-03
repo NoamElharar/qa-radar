@@ -54,6 +54,14 @@ describe('resolveStatuses', () => {
     ]);
   });
 
+  it('a copy the recruiter sent on beats a copy that only had the call', () => {
+    const saved = {
+      'comblack:443186': entry('recruiter_call', 6),
+      'comblack:443489': entry('recruiter_submitted', 9),
+    };
+    expect(resolveStatuses(saved, aliases).statuses['comblack:25288']?.status).toBe('recruiter_submitted');
+  });
+
   it('keeps the earliest application date and a pin from any copy', () => {
     const saved = {
       'comblack:443186': entry('saved', 4, { pinned: true, pinnedAt: at(4) }),

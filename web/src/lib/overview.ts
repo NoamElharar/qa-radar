@@ -37,6 +37,7 @@ export const IN_PROCESS: JobStatus[] = [
   'interview_video',
   'interview',
   'home_assignment',
+  'recruiter_submitted',
   'recruiter_call',
 ];
 

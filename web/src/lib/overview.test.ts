@@ -59,11 +59,13 @@ describe('inProcess', () => {
       item('applied', 'applied'),
       item('frontal', 'interview_frontal', 3),
       item('call-new', 'recruiter_call', 1),
+      item('submitted', 'recruiter_submitted', 7),
       item('rejected', 'rejected'),
       item('offer', 'offer', 9),
       item('saved', 'saved'),
     ];
-    expect(inProcess(items).map((i) => i.id)).toEqual(['offer', 'frontal', 'call-new', 'call-old']);
+    // "הוגשתי ע\"י מגייסת" is one step further than a call.
+    expect(inProcess(items).map((i) => i.id)).toEqual(['offer', 'frontal', 'submitted', 'call-new', 'call-old']);
   });
 });
 

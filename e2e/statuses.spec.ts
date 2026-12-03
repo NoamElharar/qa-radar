@@ -21,6 +21,7 @@ async function seedStatuses(page: Page, statuses: Record<string, string>) {
 for (const { label, title } of [
   { label: 'שיחה ממגייסת', title: TITLES.manualNew },
   { label: 'עבודת בית', title: TITLES.automationNew },
+  { label: 'הוגשתי ע"י מגייסת', title: TITLES.longNew },
 ]) {
   test(`"${label}" can be set from the job card and survives a reload`, async ({ page }) => {
     await page.goto('./');
@@ -59,6 +60,29 @@ test('filtering "שלי" by each new status shows only those jobs', async ({ pag
   await expect(row(page, TITLES.longNew)).toHaveCount(0);
 });
 
+test('"הוגשתי ע"י מגייסת" asks which company got the CV, until it is filled in', async ({ page }) => {
+  await seedStatuses(page, { 'fixture:manual': 'recruiter_call' });
+  await page.goto('./?view=mine');
+
+  const callRow = row(page, TITLES.manualNew);
+  await callRow.locator('button[aria-expanded]').click();
+  await expect(callRow.getByLabel('לקוח הקצה — החברה שבה המשרה')).toBeVisible();
+  await callRow.getByRole('radiogroup', { name: 'סטטוס' }).getByRole('radio', { name: 'הוגשתי ע"י מגייסת' }).click();
+
+  const question = callRow.getByLabel('לאיזו חברה הועברו קורות החיים? (לקוח הקצה)');
+  await expect(question).toBeVisible();
+  await question.fill('אקמה');
+  await question.blur();
+  await expect(callRow.getByLabel('לקוח הקצה — החברה שבה המשרה')).toHaveValue('אקמה');
+
+  // The step joins the application's history after the call, and both survive a reload.
+  await page.reload();
+  await expect(statusFilter(page).getByRole('button', { name: /^הוגשתי ע"י מגייסת 1$/ })).toBeVisible();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('qa-radar:statuses')!)['fixture:manual']);
+  expect(saved).toMatchObject({ status: 'recruiter_submitted', endClient: 'אקמה' });
+  expect(saved.history.map((s: { status: string }) => s.status)).toEqual(['applied', 'recruiter_call', 'recruiter_submitted']);
+});
+
 test('an interview set to Zoom is the only one shown by the Zoom filter', async ({ page }) => {
   await seedStatuses(page, { 'fixture:manual': 'interview', 'fixture:automation': 'interview' });
   await page.goto('./?view=mine');
@@ -80,13 +104,17 @@ test('an interview set to Zoom is the only one shown by the Zoom filter', async 
 
 test('the new labels render right-to-left and fit on a phone', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'mobile viewport check');
-  await seedStatuses(page, { 'fixture:manual': 'recruiter_call', 'fixture:automation': 'home_assignment' });
+  await seedStatuses(page, {
+    'fixture:manual': 'recruiter_call',
+    'fixture:automation': 'home_assignment',
+    'fixture:back': 'recruiter_submitted',
+  });
 
   // In the status menu of a job card…
   await page.goto('./');
   const job = card(page, TITLES.longNew);
   await job.getByRole('button', { name: /^סטטוס/ }).click();
-  for (const label of ['שיחה ממגייסת', 'עבודת בית']) {
+  for (const label of ['שיחה ממגייסת', 'הוגשתי ע"י מגייסת', 'עבודת בית']) {
     const item = job.getByRole('menuitemradio', { name: label });
     await expect(item).toBeInViewport();
     expect(await item.evaluate((el) => getComputedStyle(el).direction)).toBe('rtl');
@@ -94,7 +122,7 @@ test('the new labels render right-to-left and fit on a phone', async ({ page, is
 
   // …and on "שלי": the filter chips and the group headings.
   await page.goto('./?view=mine');
-  for (const label of ['שיחה ממגייסת', 'עבודת בית']) {
+  for (const label of ['שיחה ממגייסת', 'הוגשתי ע"י מגייסת', 'עבודת בית']) {
     const chip = statusFilter(page).getByRole('button', { name: new RegExp(`^${label}`) });
     await expect(chip).toBeVisible();
     expect(await chip.evaluate((el) => getComputedStyle(el).direction)).toBe('rtl');

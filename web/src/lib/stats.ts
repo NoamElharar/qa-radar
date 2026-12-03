@@ -15,6 +15,7 @@ const DAY_MS = 864e5;
 /** Any answer from the other side, a rejection included. */
 const REPLY: ReadonlySet<JobStatus> = new Set([
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview',
   'interview_video',
@@ -26,6 +27,7 @@ const REPLY: ReadonlySet<JobStatus> = new Set([
 /** A real conversation: a call, a home assignment, an interview or an offer. */
 const CONVERSATION: ReadonlySet<JobStatus> = new Set([
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview',
   'interview_video',

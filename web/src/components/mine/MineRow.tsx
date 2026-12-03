@@ -265,6 +265,7 @@ export const MineRow = memo(function MineRow({
   const client = endClientOf(item);
   // A direct job already names its company; an agency's ad only hints at it ("ארגון פיננסי").
   const clientHint = job && !job.agency ? job.company : job?.endClient && `במודעה: ${job.endClient}`;
+  const askClient = entry.status === 'recruiter_submitted' && !entry.endClient;
 
   return (
     <li
@@ -468,8 +469,12 @@ export const MineRow = memo(function MineRow({
 
           <div className="text-sm">
             <label className="block">
-              <span className="mb-1 block text-xs text-muted">
-                לקוח הקצה — החברה שבה המשרה
+              {/* Once the recruiter has sent my CV on, which company got it is what matters most (it
+                  is what the "הגשה כפולה ללקוח" warning compares), so the field asks for it. */}
+              <span
+                className={`mb-1 block text-xs ${askClient ? 'font-semibold text-brand-800 dark:text-brand-100' : 'text-muted'}`}
+              >
+                {askClient ? 'לאיזו חברה הועברו קורות החיים? (לקוח הקצה)' : 'לקוח הקצה — החברה שבה המשרה'}
               </span>
               <input
                 defaultValue={entry.endClient ?? ''}
@@ -479,7 +484,7 @@ export const MineRow = memo(function MineRow({
                   e.target.value.trim() !== (entry.endClient ?? '') &&
                   onUpdate(id, { endClient: e.target.value.trim() || undefined })
                 }
-                className={fieldClass}
+                className={`${fieldClass}${askClient ? ' ring-2 ring-brand-500/60' : ''}`}
               />
             </label>
             {overlap && <OverlapNote overlap={overlap} onShowClient={onShowClient} />}

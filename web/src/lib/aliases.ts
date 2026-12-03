@@ -6,13 +6,14 @@ import { mergeHistories, type JobStatus, type StatusEntry } from './storage.ts';
  * which beats "נצפה" (set automatically when a posting is opened).
  */
 const MERGE_RANK: Record<JobStatus, number> = {
-  offer: 11,
-  rejected: 10,
-  awaiting_answer: 9,
-  interview_frontal: 8,
-  interview: 7,
-  interview_video: 6,
-  home_assignment: 5,
+  offer: 12,
+  rejected: 11,
+  awaiting_answer: 10,
+  interview_frontal: 9,
+  interview: 8,
+  interview_video: 7,
+  home_assignment: 6,
+  recruiter_submitted: 5,
   recruiter_call: 4,
   applied: 3,
   saved: 2,

@@ -30,6 +30,7 @@ describe('statuses', () => {
       'saved',
       'applied',
       'recruiter_call',
+      'recruiter_submitted',
       'home_assignment',
       'interview_video',
       'interview_frontal',
@@ -42,6 +43,13 @@ describe('statuses', () => {
     expect(STATUS_LABELS.applied).toBe('הגשתי');
     expect(STATUS_LABELS.recruiter_call).toBe('שיחה ממגייסת');
     expect(STATUS_LABELS.home_assignment).toBe('עבודת בית');
+  });
+
+  it('separates "the recruiter sent my CV on" from the call itself', () => {
+    expect(STATUS_LABELS.recruiter_submitted).toBe('הוגשתי ע"י מגייסת');
+    expect(STATUS_DESCRIPTIONS.recruiter_submitted).toBeTruthy();
+    expect(HANDLED_STATUSES.has('recruiter_submitted')).toBe(true);
+    expect(ALL_STATUSES.indexOf('recruiter_submitted')).toBe(ALL_STATUSES.indexOf('recruiter_call') + 1);
   });
 
   it('splits "ראיון" into video, frontal and waiting for the answer — in that order', () => {

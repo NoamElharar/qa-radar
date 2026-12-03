@@ -26,6 +26,7 @@ const STATUS_CHOICES: JobStatus[] = [
   'applied',
   'saved',
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview_video',
   'interview_frontal',

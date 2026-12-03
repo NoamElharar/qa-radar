@@ -297,7 +297,7 @@ describe('the interview split (video → frontal → waiting for the answer)', (
     expect(withLegacy).toContain('interview');
     const without = visiblePipeline(mineStats(items.filter((i) => i.id !== 'legacy'), now).byStatus);
     expect(without).not.toContain('interview');
-    expect(without.slice(4)).toEqual(['interview_video', 'interview_frontal', 'awaiting_answer', 'offer']);
+    expect(without.slice(-4)).toEqual(['interview_video', 'interview_frontal', 'awaiting_answer', 'offer']);
   });
 
   it('the new statuses can be filtered and kept in the URL', () => {

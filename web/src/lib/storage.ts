@@ -8,6 +8,8 @@ export type JobStatus =
   | 'saved'
   | 'applied'
   | 'recruiter_call'
+  /** The recruiter actually sent my CV to the hiring company (after the screening call). */
+  | 'recruiter_submitted'
   | 'home_assignment'
   /** Legacy (before the split into video / frontal): kept so older entries stay readable; not offered. */
   | 'interview'
@@ -24,6 +26,7 @@ export const STATUS_LABELS: Record<JobStatus | 'new', string> = {
   saved: 'שמור',
   applied: 'הגשתי',
   recruiter_call: 'שיחה ממגייסת',
+  recruiter_submitted: 'הוגשתי ע"י מגייסת',
   home_assignment: 'עבודת בית',
   interview: 'ראיון',
   interview_video: 'ראיון שיחת וידאו',
@@ -38,6 +41,8 @@ export const STATUS_LABELS: Record<JobStatus | 'new', string> = {
 export const STATUS_DESCRIPTIONS: Partial<Record<JobStatus, string>> = {
   recruiter_call:
     'שיחת סינון טלפונית קצרה עם מגייסת מחברת השמה, שבה שואלים על הרקע והניסיון שלי לפני שמעבירים את קורות החיים למעסיקים.',
+  recruiter_submitted:
+    'המגייסת העבירה את קורות החיים שלי לחברה שמגייסת — השלב שאחרי שיחת הסינון (לא אחרי כל שיחה זה קורה).',
   home_assignment: 'החברה שלחה לי עבודת בית להכין לפני הראיון.',
   interview_video: 'ראיון בשיחת וידאו (Zoom / Teams / Google Meet) — לרוב השלב הראשון מול החברה.',
   interview_frontal: 'ראיון פנים אל פנים במשרדי החברה — לרוב השלב שאחרי ראיון הווידאו.',
@@ -50,6 +55,7 @@ export const ALL_STATUSES: JobStatus[] = [
   'saved',
   'applied',
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview',
   'interview_video',
@@ -71,6 +77,7 @@ export const STATUS_ORDER: JobStatus[] = ALL_STATUSES.filter((s) => !LEGACY_STAT
 export const HANDLED_STATUSES: ReadonlySet<JobStatus> = new Set([
   'applied',
   'recruiter_call',
+  'recruiter_submitted',
   'home_assignment',
   'interview',
   'interview_video',
