@@ -2587,5 +2587,45 @@
     "baseline": false,
     "reappearedAt": "2026-11-19T10:01:02.944Z",
     "closedAt": "2026-11-22T16:00:42.926Z"
+  },
+  {
+    "id": "ness:42883",
+    "sourceId": "ness",
+    "sourceJobId": "42883",
+    "url": "https://www.ness-tech.co.il/careers/#42883",
+    "title": "בודק/ת תוכנה IVR",
+    "agency": "NESS",
+    "locationText": "אזור המרכז",
+    "snippet": "בדיקות והבטחת איכות בודק/ת תוכנה לחברת נס (NESS) דרוש/ה בודק/ת תוכנה IVR. התפקיד כולל, אחריות על תכנון, ביצוע ותיעוד בדיקות למערכות IVR (Interactive Voice Response), תוך הבטחת תקינות תהליכי השירות הקולי, איכות חוויית המשתמש, אינטגרציה למערכות ליבה ועמידה בדרישות העסקיות. משרה מלאה והיברידית, בלוד. דרישות: ניסיון של חצי שנה ומעלה בבדיקות תוכנה - חובה. ניסיון בכתיבת מסמכי בדיקות ותסריטי בדיקה - חובה . נסיון בטלפוניה IVR- חובה. ניסיון בעבודה עם מערכות ניהול תקלות (JIRA / QC / Azure DevOps) - חובה. עבודה מול SQL ברמה בסיסית - יתרון .",
+    "tags": [
+      "דאטה/DB",
+      "ענן/DevOps"
+    ],
+    "seniority": "unknown",
+    "regions": [
+      "center",
+      "remote"
+    ],
+    "score": 62,
+    "matched": [
+      "SQL",
+      "Jira / Xray",
+      "Backend / Batch"
+    ],
+    "missing": [
+      "CI/CD"
+    ],
+    "firstSeenAt": "2026-10-04T08:27:15.595Z",
+    "lastSeenAt": "2026-11-22T15:00:49.746Z",
+    "missingStreak": 3,
+    "state": "closed",
+    "baseline": true,
+    "requires": [
+      "SQL",
+      "Jira / Xray",
+      "Backend / Batch",
+      "CI/CD"
+    ],
+    "closedAt": "2026-11-22T18:00:42.382Z"
   }
 ]
