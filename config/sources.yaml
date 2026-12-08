@@ -659,9 +659,10 @@ sources:
     tier: D
     adapter: link-out
     homepage: https://www.abra-it.com/career/?category=Automation+%26+QA#jobs
-    note: תקנון האתר אוסר שימוש ברובוטים ובזחלנים לאחזור מידע ועקיפת הגבלות גישה
+    note: תקנון האתר אוסר שימוש ברובוטים ובזחלנים לאחזור מידע ועקיפת הגבלות גישה (וגם דף המשרות של Abra ב-HRmony חסום לרובוטים ב-robots.txt)
     quickLinks:
       - { label: 'Automation & QA', url: 'https://www.abra-it.com/career/?category=Automation+%26+QA#jobs' }
+      - { label: 'כל המשרות (HRmony)', url: 'https://hrmony.ai/careers/1956' } # robots.txt: Disallow /careers
 
   - id: nisha
     name: נישה
