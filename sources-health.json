@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T19:01:05.057Z",
+  "generatedAt": "2026-12-20T22:01:31.804Z",
   "sources": [
     {
       "id": "linkedin",
@@ -128,8 +128,8 @@
       "type": "agency",
       "tier": "B",
       "homepage": "https://www.gotfriends.co.il/jobslobby/qa/",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         588,
@@ -143,11 +143,12 @@
         588,
         588
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 588,
-      "kept": 573,
-      "durationMs": 156360
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 403 for https://www.gotfriends.co.il/jobslobby/qa/?page=1",
+      "durationMs": 2288
     },
     {
       "id": "goozali",
@@ -177,7 +178,6 @@
       "consecutiveFailures": 0,
       "baselineDone": true,
       "recentCounts": [
-        209,
         208,
         209,
         209,
@@ -186,13 +186,14 @@
         208,
         208,
         208,
-        208
+        208,
+        209
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 208,
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
+      "fetched": 209,
       "kept": 29,
-      "durationMs": 3383
+      "durationMs": 2983
     },
     {
       "id": "proceed",
@@ -251,11 +252,11 @@
         15,
         15
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 15,
       "kept": 3,
-      "durationMs": 5062
+      "durationMs": 4466
     },
     {
       "id": "sqlink",
@@ -287,7 +288,7 @@
       "tier": "B",
       "homepage": "https://logica-it.com/jobs/",
       "status": "error",
-      "consecutiveFailures": 160,
+      "consecutiveFailures": 161,
       "baselineDone": true,
       "recentCounts": [
         154,
@@ -301,12 +302,12 @@
         157,
         157
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-09T18:01:44.227Z",
       "fetched": 0,
       "kept": 0,
       "error": "no job items matched \"div.item.mix\" — the page layout changed or the site served a block page",
-      "durationMs": 6498
+      "durationMs": 8588
     },
     {
       "id": "compie",
@@ -329,11 +330,11 @@
         12,
         12
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 12,
       "kept": 0,
-      "durationMs": 2257
+      "durationMs": 2396
     },
     {
       "id": "commit",
@@ -348,19 +349,19 @@
         135,
         135,
         135,
-        135,
         137,
+        138,
         138,
         138,
         138,
         138,
         138
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 138,
       "kept": 2,
-      "durationMs": 6868
+      "durationMs": 8120
     },
     {
       "id": "comblack",
@@ -383,11 +384,11 @@
         315,
         315
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 315,
       "kept": 16,
-      "durationMs": 11735
+      "durationMs": 12101
     },
     {
       "id": "tesnet",
@@ -410,11 +411,11 @@
         31,
         31
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 31,
       "kept": 11,
-      "durationMs": 3282
+      "durationMs": 3726
     },
     {
       "id": "aman",
@@ -437,11 +438,11 @@
         0,
         0
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 0,
       "kept": 0,
-      "durationMs": 3748
+      "durationMs": 6361
     },
     {
       "id": "medulla",
@@ -449,8 +450,8 @@
       "type": "agency",
       "tier": "A",
       "homepage": "https://medulla.co.il/new-jobs/",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         30,
@@ -464,11 +465,12 @@
         30,
         30
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 30,
-      "kept": 2,
-      "durationMs": 10431
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 415 for https://medulla.co.il/jobs/feed/",
+      "durationMs": 5170
     },
     {
       "id": "amanet",
@@ -518,11 +520,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 256,
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
+      "fetched": 255,
       "kept": 3,
-      "durationMs": 13301,
+      "durationMs": 13125,
       "watch": [
         {
           "key": "db85843b8b42",
@@ -752,8 +754,8 @@
       "type": "agency",
       "tier": "B",
       "homepage": "https://yaelgroup.com/jobs/",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         250,
@@ -767,11 +769,12 @@
         249,
         249
       ],
-      "lastRunAt": "2026-12-20T18:01:16.742Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T18:01:16.742Z",
-      "fetched": 249,
-      "kept": 22,
-      "durationMs": 4230
+      "fetched": 0,
+      "kept": 0,
+      "error": "no job items matched \"div.job_item\" — the page layout changed or the site served a block page",
+      "durationMs": 3638
     },
     {
       "id": "ozsoftware",
@@ -794,11 +797,11 @@
         66,
         66
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 66,
       "kept": 6,
-      "durationMs": 6785
+      "durationMs": 6959
     },
     {
       "id": "mertens",
@@ -806,8 +809,8 @@
       "type": "agency",
       "tier": "B",
       "homepage": "https://mertens.malam.com/career/",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         259,
@@ -821,11 +824,12 @@
         258,
         258
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 258,
-      "kept": 8,
-      "durationMs": 6776
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 403 for https://mertens.malam.com/%d7%a8%d7%a9%d7%99%d7%9e%d7%aa-%d7%9e%d7%a9%d7%a8%d7%95%d7%aa-%d7%a8%d7%92%d7%99%d7%9c/?prof=&loc=&t=",
+      "durationMs": 3750
     },
     {
       "id": "bynet",
@@ -848,11 +852,11 @@
         27,
         27
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 27,
       "kept": 0,
-      "durationMs": 6511
+      "durationMs": 6317
     },
     {
       "id": "malamteam",
@@ -933,11 +937,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 24,
       "kept": 0,
-      "durationMs": 8990,
+      "durationMs": 9443,
       "watch": []
     },
     {
@@ -961,11 +965,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 68,
       "kept": 2,
-      "durationMs": 6789,
+      "durationMs": 5418,
       "watch": [
         {
           "key": "a8e89e10c9d3",
@@ -1018,11 +1022,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 54,
       "kept": 3,
-      "durationMs": 7654,
+      "durationMs": 8822,
       "watch": [
         {
           "key": "dd8f386e34fc",
@@ -1093,8 +1097,8 @@
       "type": "agency",
       "tier": "B",
       "homepage": "https://horizontech.co.il/שירותים/קריירה/",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         258,
@@ -1108,11 +1112,12 @@
         239,
         239
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 239,
-      "kept": 21,
-      "durationMs": 4066
+      "fetched": 0,
+      "kept": 0,
+      "error": "no job items matched \"div.job-container\" — the page layout changed or the site served a block page",
+      "durationMs": 4636
     },
     {
       "id": "peax",
@@ -1128,12 +1133,12 @@
       ],
       "note": "תנאי השימוש אוסרים העתקה, הצגה או הנגשה לציבור של תוכן האתר ויצירת מאגר ממנו — הרדאר רק סופר משרות QA ולא שומר את תוכנן",
       "status": "link-out",
-      "consecutiveFailures": 542,
+      "consecutiveFailures": 543,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "error": "HTTP 403 for https://peax.co.il/career/",
-      "durationMs": 6418
+      "durationMs": 5148
     },
     {
       "id": "qualityai",
@@ -1152,11 +1157,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 49,
       "kept": 22,
-      "durationMs": 11704,
+      "durationMs": 10883,
       "watch": [
         {
           "key": "a947479d7107",
@@ -1351,8 +1356,8 @@
       "type": "agency",
       "tier": "A",
       "homepage": "https://ucl-group.co.il/career/",
-      "status": "error",
-      "consecutiveFailures": 4,
+      "status": "ok",
+      "consecutiveFailures": 0,
       "baselineDone": true,
       "recentCounts": [
         51,
@@ -1361,17 +1366,16 @@
         51,
         51,
         51,
-        51,
         50,
         50,
+        52,
         52
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T15:01:29.897Z",
-      "fetched": 0,
-      "kept": 0,
-      "error": "robots.txt unavailable for https://ucl-group.co.il (unreachable: fetch failed) — skipped this run to be safe",
-      "durationMs": 11087
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
+      "fetched": 52,
+      "kept": 5,
+      "durationMs": 5888
     },
     {
       "id": "banani-hr",
@@ -1394,11 +1398,11 @@
         19,
         19
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 19,
       "kept": 1,
-      "durationMs": 3768
+      "durationMs": 5013
     },
     {
       "id": "qualigate",
@@ -1406,8 +1410,8 @@
       "type": "agency",
       "tier": "A",
       "homepage": "https://www.qualigate.co.il/משרות/משרות-qa-ידני/",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         5,
@@ -1421,11 +1425,12 @@
         5,
         5
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 5,
-      "kept": 2,
-      "durationMs": 5019
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 415 for https://www.qualigate.co.il/?feed=job_feed",
+      "durationMs": 5454
     },
     {
       "id": "urtalent",
@@ -1448,11 +1453,11 @@
         73,
         73
       ],
-      "lastRunAt": "2026-12-20T18:01:16.742Z",
-      "lastSuccessAt": "2026-12-20T18:01:16.742Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 73,
       "kept": 9,
-      "durationMs": 44954
+      "durationMs": 46064
     },
     {
       "id": "inmanage",
@@ -1475,11 +1480,11 @@
         15,
         15
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 15,
       "kept": 1,
-      "durationMs": 4312
+      "durationMs": 5204
     },
     {
       "id": "moveo",
@@ -1502,11 +1507,11 @@
         73,
         73
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 73,
       "kept": 3,
-      "durationMs": 3730
+      "durationMs": 4636
     },
     {
       "id": "logon",
@@ -1514,8 +1519,8 @@
       "type": "agency",
       "tier": "B",
       "homepage": "https://b.log-on.com/חיפוש-משרות-בהייטק/?areas=786,571,568,569",
-      "status": "ok",
-      "consecutiveFailures": 0,
+      "status": "error",
+      "consecutiveFailures": 1,
       "baselineDone": true,
       "recentCounts": [
         54,
@@ -1529,11 +1534,12 @@
         54,
         54
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
-      "fetched": 54,
-      "kept": 50,
-      "durationMs": 21439
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 403 for https://b.log-on.com/%D7%97%D7%99%D7%A4%D7%95%D7%A9-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%94%D7%99%D7%99%D7%98%D7%A7/?areas=786,314,570,571,143,573,568,745,666,569,513,223,319,593,523,529,346,623,327",
+      "durationMs": 6077
     },
     {
       "id": "abra",
@@ -1583,11 +1589,11 @@
         1,
         1
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 1,
       "kept": 1,
-      "durationMs": 4677
+      "durationMs": 5819
     },
     {
       "id": "dialog",
@@ -1628,11 +1634,11 @@
         17,
         17
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 17,
       "kept": 0,
-      "durationMs": 8521
+      "durationMs": 10334
     },
     {
       "id": "max",
@@ -1655,11 +1661,11 @@
         21,
         21
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 21,
       "kept": 0,
-      "durationMs": 4868
+      "durationMs": 5466
     },
     {
       "id": "isracard",
@@ -1749,16 +1755,16 @@
         52,
         52,
         52,
-        52,
+        51,
         51,
         51,
         51
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 51,
       "kept": 1,
-      "durationMs": 4716
+      "durationMs": 5500
     },
     {
       "id": "mataf",
@@ -1807,11 +1813,11 @@
         4,
         4
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 4,
       "kept": 1,
-      "durationMs": 11956
+      "durationMs": 12600
     },
     {
       "id": "masav",
@@ -1834,11 +1840,11 @@
         5,
         5
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 5,
       "kept": 1,
-      "durationMs": 6426
+      "durationMs": 6079
     },
     {
       "id": "pelecard",
@@ -1854,14 +1860,15 @@
       ],
       "note": "תנאי השימוש אוסרים העתקה ופרסום של תכני האתר ללא אישור בכתב — הרדאר רק סופר משרות QA ולא שומר את תוכנן",
       "status": "link-out",
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
       "lastSuccessAt": "2026-12-20T19:01:05.057Z",
       "fetched": 6,
       "kept": 0,
-      "durationMs": 6806,
+      "error": "HTTP 403 for https://pelecard.com/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/",
+      "durationMs": 6076,
       "watch": []
     },
     {
@@ -1912,11 +1919,11 @@
         28,
         28
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 28,
       "kept": 0,
-      "durationMs": 6439
+      "durationMs": 6892
     },
     {
       "id": "xnes",
@@ -2052,11 +2059,11 @@
         44,
         44
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 44,
       "kept": 0,
-      "durationMs": 5164
+      "durationMs": 4977
     },
     {
       "id": "mobileye",
@@ -2072,18 +2079,18 @@
         152,
         152,
         152,
-        152,
         151,
         151,
         150,
         150,
+        136,
         136
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 136,
       "kept": 9,
-      "durationMs": 6656
+      "durationMs": 6074
     },
     {
       "id": "sciplay",
@@ -2106,11 +2113,11 @@
         13,
         13
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 13,
       "kept": 0,
-      "durationMs": 6475
+      "durationMs": 6368
     },
     {
       "id": "moonactive",
@@ -2133,11 +2140,11 @@
         0,
         0
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 0,
       "kept": 0,
-      "durationMs": 5003
+      "durationMs": 5139
     },
     {
       "id": "playperfect",
@@ -2160,11 +2167,11 @@
         11,
         11
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 11,
       "kept": 0,
-      "durationMs": 14619
+      "durationMs": 14946
     },
     {
       "id": "superplay",
@@ -2183,11 +2190,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 13,
       "kept": 0,
-      "durationMs": 18360,
+      "durationMs": 20563,
       "watch": []
     },
     {
@@ -2267,11 +2274,11 @@
       "consecutiveFailures": 0,
       "baselineDone": false,
       "recentCounts": [],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 0,
       "kept": 0,
-      "durationMs": 6671,
+      "durationMs": 6078,
       "watch": []
     },
     {
@@ -2325,7 +2332,6 @@
       "consecutiveFailures": 0,
       "baselineDone": true,
       "recentCounts": [
-        10,
         12,
         13,
         14,
@@ -2334,13 +2340,14 @@
         15,
         15,
         15,
+        17,
         17
       ],
-      "lastRunAt": "2026-12-20T10:01:44.144Z",
-      "lastSuccessAt": "2026-12-20T10:01:44.144Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 17,
       "kept": 0,
-      "durationMs": 9325
+      "durationMs": 8337
     },
     {
       "id": "cbc",
@@ -2363,11 +2370,11 @@
         1,
         1
       ],
-      "lastRunAt": "2026-12-20T10:01:44.144Z",
-      "lastSuccessAt": "2026-12-20T10:01:44.144Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 1,
       "kept": 0,
-      "durationMs": 9515
+      "durationMs": 7742
     },
     {
       "id": "nta",
@@ -2483,7 +2490,6 @@
       "consecutiveFailures": 0,
       "baselineDone": true,
       "recentCounts": [
-        17,
         18,
         18,
         18,
@@ -2492,13 +2498,14 @@
         18,
         18,
         18,
-        100
+        100,
+        17
       ],
-      "lastRunAt": "2026-12-20T10:01:44.144Z",
-      "lastSuccessAt": "2026-12-20T10:01:44.144Z",
-      "fetched": 100,
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
+      "fetched": 17,
       "kept": 0,
-      "durationMs": 7155
+      "durationMs": 6075
     },
     {
       "id": "reshet13",
@@ -2521,11 +2528,11 @@
         20,
         20
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 20,
       "kept": 1,
-      "durationMs": 6458
+      "durationMs": 6097
     },
     {
       "id": "keshet",
@@ -2537,22 +2544,22 @@
       "consecutiveFailures": 0,
       "baselineDone": true,
       "recentCounts": [
-        17,
         18,
         19,
         19,
         19,
+        18,
         18,
         18,
         18,
         18,
         18
       ],
-      "lastRunAt": "2026-12-20T19:01:05.057Z",
-      "lastSuccessAt": "2026-12-20T19:01:05.057Z",
+      "lastRunAt": "2026-12-20T22:01:31.804Z",
+      "lastSuccessAt": "2026-12-20T22:01:31.804Z",
       "fetched": 18,
       "kept": 1,
-      "durationMs": 16456
+      "durationMs": 18573
     }
   ]
 }
